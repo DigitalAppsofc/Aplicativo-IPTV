@@ -1,13 +1,12 @@
 {
-  "version": "2.0",
-  "versionCode": 11,
-  "releaseDate": "2026-09-27",
+  "version": "2.1",
+  "versionCode": 12,
+  "releaseDate": "2026-12-05",
   "forceUpdate": true,
-  "downloadUrl": "https://rhmkalirdplfuxbrguag.supabase.co/storage/v1/object/public/app/Prime%20Player_v2.0.apk",
+  "downloadUrl": "https://download1640.mediafire.com/vgdggrovwwvg5kwz4k4H_RljCg0zodbfIuK2UZvQ9jpt1aOLs8PnXSpij1MxcTb41cVA4CSVy1ab5fseKHY_iOXLKqKcgqftsbcTq6d659PD4TrfoH54iAiw7MP792jdsK5SQEHtKI3xXOvx7viNNoY7j7nrj00bATNOSE0Wsg/zk80zf2d3h5zz1x/Prime%2BPlayer_v2.1%2B%282%29.apk",
   "changelog": [
     "Correções de bugs.",
-    "Melhorias no Layout",
-    "Carregamento mais rapido da playlist",
+    "Novo Layout",
     "Otimizações no aplicativo",
     "Melhorias no suporte para Android TV"
   ]
